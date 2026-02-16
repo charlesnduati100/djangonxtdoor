@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HOME</title>
+    <link rel="stylesheet" href="../../static/assets/styles/main.css">
+    <link rel="stylesheet" href="../../static/assets/styles/bootstrap/css/bootstrap.css">
+    <style>
+        .navbar{
+           background-color: lightslategrey;
+           padding: 16px 30px;
+           width: 100%;
+       }
+       .nav-container{
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           width: 90%;
+       }
+       .logo{
+           color: orange;
+           font-size: 32px;
+           font-weight: bold;
+       }
+       .nav-menu{
+           display: flex;
+           list-style: none;
+           gap: 40px;
+       }
+       .nav-link{
+           color: white;
+           text-decoration: none;
+           font-size: 20px;
+           font-weight: bold;
+       }
+       .nav-link:hover{
+           background-color: white;
+           color: lightslategrey;
+           text-decoration: underline;
+           padding: 10px;
+           border-radius: 16px;
+       }
+        form{
+            background-color: dimgrey;
+            padding: 50px;
+            width: 400px;
+            border-radius: 15px;
+
+
+        }
+        label{
+            background-color: navy;
+            color: red;
+            border-radius: 2px;
+            text-decoration: none;
+            font-size: 19px;
+        }
+        button{
+            font-weight: bold;
+           font-size: 20px;
+           background-color: orange;
+           color: lightslategrey;
+           border-radius: 40px;
+           padding: 12px 30px;
+        }
+    </style>
+</head>
+<body class="">
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            Events
+            </div>
+
+    <ul class="nav-menu">
+        <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#about"class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+    </ul>
+        <div class="nav-button">
+            <button class="signup-btn">Sign Up</button>
+        </div>
+        </div>
+</nav>
+<h1 class="bg-warning text-white text-center p-3 mb-2 head-1">OUR HOME PAGE</h1>
+<h2 class="head-2">Welcome home</h2>
+<div class="container">
+    <div class="row">
+<div class="col-md-5 m-1">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31911.209930152425!2d36.75845166533207!3d-1.2284932685695946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1783bc72f65f%3A0x763ee3808cdb5e64!2sInternational%20School%20of%20Kenya!5e0!3m2!1sen!2ske!4v1770984433042!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+</div>
+<div class="col-md-5 ml-2">
+    <form action="">
+    <label>NAME:</label>
+    <input type="text"><br><br>
+    <label>EMAIL:</label>
+    <input type="email"><br><br>
+    <label>DEPARTMENT:</label>
+    <select>
+        <option>Science Department</option>
+        <option>english Department</option>
+        <option>Kiswahile Department</option>
+        <option>Mathematics Department</option>
+    </select><br><br>
+    <label>COMMENT:</label><br>
+    <textarea cols="30" rows="10"></textarea><br><br>
+    <button>SUBMIT</button>
+</form>
+
+</div>
+        </div>
+</div>
+<footer>This website is created and designed by charles &copy</footer>
+</body>
+</html>

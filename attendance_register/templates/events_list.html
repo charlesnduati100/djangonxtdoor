@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LIST</title>
+    <link rel="stylesheet" href="../../static/assets/styles/main.css">
+    <style>
+      .navbar{
+           background-color: lightslategrey;
+           padding: 16px 30px;
+           width: 100%;
+       }
+       .nav-container{
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           width: 90%;
+       }
+       .logo{
+           color: #d39e00;
+           font-size: 32px;
+           font-weight: bold;
+       }
+       .nav-menu{
+           display: flex;
+           list-style: none;
+           gap: 40px;
+       }
+       .nav-link{
+           color: orange;
+           text-decoration: none;
+           font-size: 20px;
+           font-weight: bold;
+       }
+       .nav-link:hover{
+           background-color: white;
+           color: black;
+           text-decoration: underline;
+           padding: 10px;
+           border-radius: 16px;
+       }
+       button{
+           font-weight: bold;
+           font-size: 20px;
+           background-color: orange;
+           color: lightslategrey;
+           border-radius: 40px;
+           padding: 12px 30px;
+       }
+    table{
+      width: 50%;
+      background-color: lightgreen;
+      border-collapse: collapse;
+    }
+    th,td{
+      border: 1px solid white;
+    }
+    th{
+      background-color: black;
+            font-family: "JetBrains Mono ExtraBold";
+            font-size: 30px;
+            color: chocolate;
+    }
+    main{
+      background-color: darkslategray;
+      padding: 30px;
+      border-radius: 10px;
+      margin: 20px auto;
+      max-width: 1000px;
+
+    }
+    </style>
+</head>
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            Events
+            </div>
+
+    <ul class="nav-menu">
+        <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#about"class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+    </ul>
+        <div class="nav-button">
+            <button class="signup-btn">Sign Up</button>
+        </div>
+        </div>
+</nav>
+
+<body class="bg-secondary">
+<main>
+<h1>MEMBERS LIST</h1>
+<p>ALL THE MEMBERS WHO HAVE ENTRUSTED US WITH PLANNING THEIR EVENTS </p>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Title</th>
+      <th scope="col">Date</th>
+      <th scope="col">Location</th>
+      <th scope="col">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Wedding</th>
+      <td>20/12/2025</td>
+      <td>Gemini Gardens</td>
+      <td>5 Star Event</td>
+    </tr>
+    <tr>
+      <th>Party</th>
+      <td>25/12/2025</td>
+      <td>Allion Gardens</td>
+      <td>Social Event</td>
+    </tr>
+    <tr>
+      <th>Concert</th>
+      <td>20/11/2025</td>
+      <td>infinity resort</td>
+      <td>Public Event</td>
+    </tr>
+    <tr>
+      <th>Galla</th>
+      <td>20/12/2025</td>
+      <td>Kenpinski</td>
+      <td>Corporate Event</td>
+    </tr>
+    <tr>
+      <th>Charity Event</th>
+      <td>20/06/2025</td>
+      <td>Rosedale Gardens</td>
+      <td>Community Event</td>
+    </tr>
+    <tr>
+      <th>Wedding</th>
+      <td>20/09/2025</td>
+      <td>zen Gardens</td>
+      <td>Private Event</td>
+    </tr>
+    <tr>
+      <th>Festival</th>
+      <td>25/12/2025</td>
+      <td>Green Nest Gardens</td>
+      <td>Public Event</td>
+    </tr>
+  </tbody>
+</table>
+</main>
+ <button class="end-btn mt-4">BACK</button>
+<footer>This website is created and designed by charles &copy</footer>
+</body>
+</html>
