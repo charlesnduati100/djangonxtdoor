@@ -13,3 +13,90 @@ h{
     background-color:scarlet;
     text-align: center;
 }
+.navbar{
+           background-color: lightslategrey;
+           padding: 16px 30px;
+           width: 100%;
+       }
+.nav-container{
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           width: 90%;
+       }
+.logo{
+           color: orange;
+           font-size: 32px;
+           font-weight: bold;
+       }
+.nav-menu{
+           display: flex;
+           list-style: none;
+           gap: 40px;
+       }
+.nav-link{
+           color: white;
+           text-decoration: none;
+           font-size: 20px;
+           font-weight: bold;
+       }
+.nav-link:hover{
+           background-color: white;
+           color: lightslategrey;
+           text-decoration: underline;
+           padding: 10px;
+           border-radius: 16px;
+       }
+ form{
+            background-color: dimgrey;
+            padding: 50px;
+            width: 400px;
+            border-radius: 15px;
+
+
+        }
+label{
+            background-color: #999999;
+            color: #ececf6;
+            border-radius: 2px;
+            text-decoration: none;
+            font-size: 19px;
+        }
+button{
+            font-weight: bold;
+           font-size: 20px;
+           background-color: orange;
+           color: lightslategrey;
+           border-radius: 40px;
+           padding: 12px 30px;
+        /*}*/
+ /*button{*/
+ /*          font-weight: bold;*/
+ /*          font-size: 20px;*/
+ /*          background-color: orange;*/
+ /*          color: lightslategrey;*/
+ /*          border-radius: 40px;*/
+ /*          padding: 12px 30px;*/
+ /*      }*/
+
+ table{
+      width: 50%;
+      background-color: lightgreen;
+      border-collapse: collapse;
+    }
+    th,td{
+      border: 1px solid white;
+    }
+    th{
+      background-color: black;
+            font-family: "JetBrains Mono ExtraBold";
+            font-size: 30px;
+            color: chocolate;
+    }
+    main {
+        background-color: darkslategray;
+        padding: 30px;
+        border-radius: 10px;
+        margin: 20px auto;
+        max-width: 1000px;
+    }

@@ -1,65 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>ABOUT</title>
-    <link rel="stylesheet" href="../../static/assets/styles/bootstrap/css/bootstrap.css">
-  <link rel="stylesheet" href="../../static/assets/styles/main.css">
-    <style>
-        .navbar{
-           background-color: lightslategrey;
-           padding: 16px 30px;
-           width: 100%;
-       }
-       .nav-container{
-           display: flex;
-           justify-content: space-between;
-           align-items: center;
-           width: 90%;
-       }
-       .logo{
-           color: orange;
-           font-size: 32px;
-           font-weight: bold;
-       }
-       .nav-menu{
-           display: flex;
-           list-style: none;
-           gap: 40px;
-       }
-       .nav-link{
-           color: white;
-           text-decoration: none;
-           font-size: 20px;
-           font-weight: bold;
-       }
-       .nav-link:hover{
-           background-color: white;
-           color: lightslategrey;
-           text-decoration: underline;
-           padding: 10px;
-           border-radius: 16px;
-       }
-    </style>
-</head>
-<body>
-<nav class="navbar">
-    <div class="nav-container">
-        <div class="logo">
-            Events
-            </div>
+{% extends 'base.html' %}
+{% block title %}
+    About
+{% endblock%}
 
-    <ul class="nav-menu">
-        <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
-        <li class="nav-item"><a href="#about"class="nav-link">About Us</a></li>
-        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-        <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
-    </ul>
-        <div class="nav-button">
-            <button class="signup-btn">Sign Up</button>
-        </div>
-        </div>
-</nav>
+{% block content %}
+
 <h3 class="bg-info text-center text-dark p-2 mb-1">FOR MORE INFOMATION</h3>
 <!--<div class="bg-danger text-black fw-bold ">-->
 <P>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium cum cupiditate, delectus esse expedita inventore ipsa, iure laboriosam modi necessitatibus pariatur possimus provident qui quia quis quos recusandae repellat sint soluta temporibus ullam velit vero? Atque cupiditate dignissimos dolor modi, mollitia perspiciatis qui quo voluptatem! Inventore, quod tempora! Adipisci blanditiis, deleniti distinctio earum eligendi est ipsum nostrum optio quas quidem, repellendus repudiandae sequi unde, voluptates voluptatum! A architecto beatae blanditiis commodi corporis culpa dicta ea, enim exercitationem fugiat harum hic magnam minus modi nam odio, perspiciatis repellat, repudiandae similique totam.</P>
@@ -79,9 +24,10 @@
     </div>
     <div class="carousel-item">
       <img src="../../static/assets/images/pexels-wedding-1846114_1280.jpg" class="d-block w-100" alt="...">
+
     </div>
     <div class="carousel-item">
-      <img src="../../static/assets/images/kaboompics-table-setting-791149_1280.jpg" class="d-block w-100" alt="..."><img
+      <img src="../../static/assets/images/kaboompics-table-setting-791149_1280.jpg" class="d-block w-100" alt="...">
     </div>
   </div>
   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
@@ -93,6 +39,5 @@
     <span class="visually-hidden">Next</span>
   </button>
 </div>
-<footer>This website is created and designed by charles &copy</footer>
-</body>
-</html>
+{% endblock %}
+
